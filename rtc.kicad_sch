@@ -2225,7 +2225,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SuperCapacitor:CP_Radial_D20.0mm_P5.00mm"
 			(at 168.6052 50.8 0)
 			(effects
 				(font
@@ -2433,7 +2433,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 237.49 53.6448 0)
 			(effects
 				(font
@@ -2999,7 +2999,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 218.44 36.83 0)
 			(effects
 				(font
