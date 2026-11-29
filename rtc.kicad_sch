@@ -197,25 +197,6 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at 10.16 5.08 180)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin output line
 					(at 12.7 2.54 180)
 					(length 2.54)
@@ -1462,16 +1443,16 @@
 		(uuid "6a4cbf2b-6d1b-4ffb-bedd-06a38af92f59")
 	)
 	(junction
+		(at 243.84 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7395d4f5-3ee2-4128-ab73-db29218cb809")
+	)
+	(junction
 		(at 207.01 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80158a79-39b4-4ec1-a0d0-dd11974c889b")
-	)
-	(junction
-		(at 243.84 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9be510dd-b629-43f3-a399-a50fff31b88f")
 	)
 	(junction
 		(at 167.64 50.8)
@@ -1552,16 +1533,6 @@
 			(type default)
 		)
 		(uuid "375fd03e-5220-4ab3-8364-1b73d5f17750")
-	)
-	(wire
-		(pts
-			(xy 243.84 54.61) (xy 243.84 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38770c59-799a-49c6-aec1-fff5483e4fc8")
 	)
 	(wire
 		(pts
@@ -1682,6 +1653,16 @@
 			(type default)
 		)
 		(uuid "a37ae0c2-3a49-4619-b893-efdb9f7661de")
+	)
+	(wire
+		(pts
+			(xy 243.84 54.61) (xy 243.84 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8814f4c-69c5-447f-82a7-cf389ffbd3ac")
 	)
 	(wire
 		(pts
@@ -2558,9 +2539,6 @@
 		)
 		(pin "6"
 			(uuid "6311aa7e-26d2-4121-9700-56d673369320")
-		)
-		(pin "8"
-			(uuid "724b8203-8b95-411d-8c0f-7f37d64257a4")
 		)
 		(pin "5"
 			(uuid "b894e101-8ac0-4087-a547-f85974d9c688")
@@ -3646,7 +3624,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "JLCPCB_parts:OSC-SMD_4P-L8.0-W3.2-BL"
+		(property "Footprint" "Crystal:Crystal_C38-LF_D3.0mm_L8.0mm_Vertical"
 			(at 215.9 77.47 0)
 			(effects
 				(font
