@@ -1764,6 +1764,16 @@
 		)
 		(uuid "f5f7a27d-42c1-420b-a756-9e0c67485b07")
 	)
+	(label "RTC_VDD"
+		(at 243.84 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "81a605b9-5973-4868-a9dd-55b0e615df77")
+	)
 	(global_label "RTC_SDA"
 		(shape bidirectional)
 		(at 195.58 68.58 180)

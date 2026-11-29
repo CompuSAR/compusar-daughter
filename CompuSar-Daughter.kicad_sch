@@ -5086,7 +5086,7 @@
 		)
 		(uuid "fff98be9-c253-4c68-878a-f3cae951b614")
 	)
-	(global_label "USB_DM"
+	(global_label "USB_D-"
 		(shape bidirectional)
 		(at 71.12 113.03 180)
 		(fields_autoplaced yes)
@@ -5098,7 +5098,7 @@
 		)
 		(uuid "04ee2d4a-42bd-426e-8478-15939a0f112f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.5245 113.03 0)
+			(at 59.4035 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5317,7 +5317,7 @@
 			)
 		)
 	)
-	(global_label "USB_DP"
+	(global_label "USB_D+"
 		(shape bidirectional)
 		(at 90.17 113.03 0)
 		(fields_autoplaced yes)
@@ -5329,7 +5329,7 @@
 		)
 		(uuid "957d03c7-52fc-4c23-95a3-63f2d45436ae")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.5841 113.03 0)
+			(at 101.8865 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)

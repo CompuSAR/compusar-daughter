@@ -2583,16 +2583,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 55.88) (xy 43.18 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2aae3db8-3a2d-40e0-8911-65492e15691d")
-	)
-	(wire
-		(pts
 			(xy 48.26 40.64) (xy 31.75 40.64)
 		)
 		(stroke
@@ -2680,6 +2670,16 @@
 			(type default)
 		)
 		(uuid "39d99867-cb74-4af3-ae44-8844e3e454c1")
+	)
+	(wire
+		(pts
+			(xy 43.18 55.88) (xy 55.88 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d8ec99b-1cd6-4127-b047-738d6bd79d35")
 	)
 	(wire
 		(pts
@@ -3343,7 +3343,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 55.88) (xy 55.88 55.88)
+			(xy 55.88 55.88) (xy 69.85 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3951,6 +3951,86 @@
 		)
 		(uuid "fada50e1-d8d3-4a6b-aa1c-03deb8cdaccd")
 	)
+	(label "USB_PORT2_D+"
+		(at 205.74 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "20116ee5-c735-4330-9a96-4d91c9afe55a")
+	)
+	(label "USB_PORT4_D-"
+		(at 201.93 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "24481dcf-0201-4aa1-b89f-1be679eead3a")
+	)
+	(label "USB_PORT1_D-"
+		(at 200.66 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e9bbfb8-4593-4253-80c1-130ca03e8276")
+	)
+	(label "USB_PORT2_D-"
+		(at 214.63 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7858cf45-7463-48c3-b192-3e08f99337d7")
+	)
+	(label "USB_PORT3_D+"
+		(at 208.28 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9934d544-81d8-4a51-a31b-842836f84914")
+	)
+	(label "USB_PORT3_D-"
+		(at 215.9 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4623f14-b8fb-4486-9e64-70370105875d")
+	)
+	(label "USB_PORT4_D+"
+		(at 194.31 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bfcc8f77-02f2-45ba-8729-b368565c9942")
+	)
+	(label "USB_PORT1_D+"
+		(at 191.77 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "caee4cde-6172-4428-98f5-17a87dc2815b")
+	)
 	(global_label "USB_RST"
 		(shape input)
 		(at 43.18 88.9 180)
@@ -4014,7 +4094,7 @@
 			)
 		)
 	)
-	(global_label "USB_DM"
+	(global_label "USB_D-"
 		(shape bidirectional)
 		(at 43.18 59.69 180)
 		(fields_autoplaced yes)
@@ -4026,7 +4106,7 @@
 		)
 		(uuid "975397a4-3822-44ca-8a8c-570e9e62a314")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.5845 59.69 0)
+			(at 31.4635 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4056,7 +4136,7 @@
 			)
 		)
 	)
-	(global_label "USB_DP"
+	(global_label "USB_D+"
 		(shape bidirectional)
 		(at 43.18 55.88 180)
 		(fields_autoplaced yes)
@@ -4068,7 +4148,7 @@
 		)
 		(uuid "9d91f82c-1537-425d-991e-52d1c46a8ae1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.7659 55.88 0)
+			(at 31.4635 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12556,7 +12636,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 250.19 69.85 90)
+		(at 250.19 69.85 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12565,7 +12645,7 @@
 		(fields_autoplaced yes)
 		(uuid "e789bf68-7fb4-401c-b22c-1ac1dfd2196c")
 		(property "Reference" "C17"
-			(at 249.301 62.23 90)
+			(at 251.079 62.23 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12573,7 +12653,7 @@
 			)
 		)
 		(property "Value" "100uF/16V"
-			(at 249.301 64.77 90)
+			(at 251.079 64.77 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12581,7 +12661,7 @@
 			)
 		)
 		(property "Footprint" "JLCPCB_parts:CAP-SMD_BD5.0-L5.3-W5.3-LS6.3-FD"
-			(at 254 68.8848 0)
+			(at 246.38 70.8152 0)
 			(effects
 				(font
 					(size 1.27 1.27)
