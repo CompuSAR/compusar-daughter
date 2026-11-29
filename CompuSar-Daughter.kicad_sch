@@ -9211,7 +9211,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "JLCPCB_parts:CAP-TH_BD5.0-P2.00-D0.5-FD-1"
+		(property "Footprint" "JLCPCB_parts:CAP-SMD_BD5.0-L5.3-W5.3-LS6.3-FD"
 			(at 105.1052 102.87 0)
 			(effects
 				(font

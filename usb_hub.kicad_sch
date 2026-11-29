@@ -7290,7 +7290,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "JLCPCB_parts:CAP-TH_BD5.0-P2.00-D0.5-FD-1"
+		(property "Footprint" "JLCPCB_parts:CAP-SMD_BD5.0-L5.3-W5.3-LS6.3-FD"
 			(at 238.4552 39.37 0)
 			(effects
 				(font
@@ -8753,7 +8753,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "JLCPCB_parts:CAP-TH_BD5.0-P2.00-D0.5-FD-1"
+		(property "Footprint" "JLCPCB_parts:CAP-SMD_BD5.0-L5.3-W5.3-LS6.3-FD"
 			(at 240.9952 137.16 0)
 			(effects
 				(font
@@ -8994,7 +8994,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "JLCPCB_parts:CAP-TH_BD5.0-P2.00-D0.5-FD-1"
+		(property "Footprint" "JLCPCB_parts:CAP-SMD_BD5.0-L5.3-W5.3-LS6.3-FD"
 			(at 247.3452 106.68 0)
 			(effects
 				(font
@@ -12580,7 +12580,7 @@
 				)
 			)
 		)
-		(property "Footprint" "JLCPCB_parts:CAP-TH_BD5.0-P2.00-D0.5-FD-1"
+		(property "Footprint" "JLCPCB_parts:CAP-SMD_BD5.0-L5.3-W5.3-LS6.3-FD"
 			(at 254 68.8848 0)
 			(effects
 				(font
