@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 3.0,
+          "height": 6.0,
+          "width": 6.0
         },
         "silk_line_width": 0.1524,
         "silk_text_italic": false,
@@ -58,7 +58,44 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|121417500|90170000|8d38e8d0-c5c5-487d-9700-b2e8f32d199c|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "silk_overlap|84975000|105475000|415ce638-b259-4806-addb-bd524d8d557e|a5b6ecba-f404-4405-9a09-b3ae70eb47c5",
+          "Intentional overlap to mark connector's key"
+        ],
+        [
+          "starved_thermal|100850000|90000000|252cf871-37de-405a-bf9f-ae126a7b988d|64fb480c-235a-45ab-b55d-505a0477deba|F.Cu",
+          "One thermal output reasonable in context (100K resistor for voltage division)"
+        ],
+        [
+          "starved_thermal|102430000|68222500|2e2739f0-f1c1-4749-b361-d69d6b224c1e|75c82dca-ea1c-4d5f-ad24-5f041d5e4d1b|B.Cu",
+          "Thermal relief on in1 and front layers"
+        ],
+        [
+          "starved_thermal|115570000|68222500|2e2739f0-f1c1-4749-b361-d69d6b224c1e|76a0a297-3479-4236-8194-702762f1b59b|B.Cu",
+          "Thermal relief on in1 and front layers"
+        ],
+        [
+          "starved_thermal|80750000|92250000|2e2739f0-f1c1-4749-b361-d69d6b224c1e|61d9561b-ed9a-4a7b-b1b4-9d32d5201d31|B.Cu",
+          "One relief reasonable in this context"
+        ],
+        [
+          "starved_thermal|80890000|101610000|252cf871-37de-405a-bf9f-ae126a7b988d|59f90c1b-292f-411e-b6e0-9fd204451b1c|F.Cu",
+          "Through hole with relief on 3 layers"
+        ],
+        [
+          "starved_thermal|84500000|70932500|2e2739f0-f1c1-4749-b361-d69d6b224c1e|00de41d0-8b9c-4b04-8e71-800938d4a92c|B.Cu",
+          "Thermal relief on in1 and front layers"
+        ],
+        [
+          "starved_thermal|94570000|68222500|2e2739f0-f1c1-4749-b361-d69d6b224c1e|0afb342f-3345-4f35-9f75-102d085fc5ff|B.Cu",
+          "Thermal relief on in1 and front layers"
+        ]
+      ],
       "meta": {
         "version": 2
       },
