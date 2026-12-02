@@ -2042,6 +2042,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 167.64 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "9cfc9fd4-f3bd-48ec-b064-500c25bb9226")
 		)
@@ -2288,7 +2297,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706098724622336-C21190.pdf?response-content-disposition=attachment%3B%20filename%3DC21190.pdf%3B%20filename%2A%3DUTF-8%27%27C21190.pdf&x-oss-date=20261202T195045Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=790736339e6797196a847e0e388ad83efc9d677d220848b67d84a26bacf8092e"
 			(at 201.93 54.61 0)
 			(effects
 				(font
@@ -2477,6 +2486,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C21190"
+			(at 201.93 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "899a85ef-7768-4e69-bf21-158ca53fb5ee")
 		)
@@ -2539,6 +2557,15 @@
 			)
 		)
 		(property "Description" "I2C Real-Time Clock Calendar w/ Alarm, DFN-10"
+			(at 243.84 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C5151540"
 			(at 243.84 71.12 0)
 			(effects
 				(font
@@ -2806,6 +2833,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 167.64 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d126ece6-2b90-43af-8de9-f387a83f8305")
 		)
@@ -2858,7 +2894,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706098724622336-C21190.pdf?response-content-disposition=attachment%3B%20filename%3DC21190.pdf%3B%20filename%2A%3DUTF-8%27%27C21190.pdf&x-oss-date=20261202T195045Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=790736339e6797196a847e0e388ad83efc9d677d220848b67d84a26bacf8092e"
 			(at 212.09 54.61 0)
 			(effects
 				(font
@@ -3047,6 +3083,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C21190"
+			(at 212.09 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7b0c3431-43f4-4c7b-88a6-b979cbfc28d3")
 		)
@@ -3097,7 +3142,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8667086713656442880-C14663.pdf?response-content-disposition=attachment%3B%20filename%3DC14663.pdf%3B%20filename%2A%3DUTF-8%27%27C14663.pdf&x-oss-date=20261202T200239Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=969e01d7ebd8ab9adc09bb0f9152cbe68fbe5815f7622638e3c2a9ff4ebd3f18"
 			(at 233.68 54.61 0)
 			(effects
 				(font
@@ -3286,6 +3331,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 233.68 54.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "83ad7d1e-b048-4bef-9ebc-d69dad2d573a")
 		)
@@ -3336,7 +3390,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706114218790912-C22775.pdf?response-content-disposition=attachment%3B%20filename%3DC22775.pdf%3B%20filename%2A%3DUTF-8%27%27C22775.pdf&x-oss-date=20261202T200618Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D2A8iDnZtO4vvdMX7Fh0gtVcxUtZL%2BkDz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qc9dqSQK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqpvTOghUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIQ4ZMy6KWD5sagAETSHAPPK53y7Qz2wOs8tI9epLhCxeGLoXOOCvhFnPtZE1ZNiPs3KlbMU5FBhksbsWyVTW9oaFtU60nbfbYly%2FDuRC2uD7XJJ8Ya8EWhs0hU6ooACK1wE%2BJTZJ7ecsu6szr7M%2Bumn1Nnfj2BG4RBfLK2VaL0Xi9F%2B4q74qRFIk0fyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcCHr7pDoU963XtcHxYCxZWUr%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=2f1b5a9eab1e92dfe81e9319e85478fd229eade0a0d0fd60dd6b827148139b23"
 			(at 191.77 41.91 0)
 			(effects
 				(font
@@ -3517,6 +3571,15 @@
 			)
 		)
 		(property "Type" ""
+			(at 191.77 41.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C22775"
 			(at 191.77 41.91 90)
 			(effects
 				(font
@@ -3832,6 +3895,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 215.9 77.47 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "46dd19dc-8c9a-476d-b60e-457e8a427822")
 		)
@@ -4073,6 +4145,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 154.94 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "224c8ff0-befc-447e-bfb8-554deb7f8f90")
 		)
@@ -4187,7 +4268,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8550723919343329280-C191023.pdf?response-content-disposition=attachment%3B%20filename%3DC191023.pdf%3B%20filename%2A%3DUTF-8%27%27C191023.pdf&x-oss-date=20261202T200218Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c5f54401b3ecf8f6def78e623c9bd88e8039cd407676c217b148923934f8bc6c"
 			(at 218.44 36.83 0)
 			(effects
 				(font
@@ -4368,6 +4449,15 @@
 			)
 		)
 		(property "Type" ""
+			(at 218.44 36.83 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C191023"
 			(at 218.44 36.83 90)
 			(effects
 				(font
