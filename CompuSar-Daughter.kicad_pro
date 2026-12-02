@@ -65,7 +65,7 @@
         ],
         [
           "silk_overlap|84975000|105475000|415ce638-b259-4806-addb-bd524d8d557e|a5b6ecba-f404-4405-9a09-b3ae70eb47c5",
-          "Intentional overlap to mark connector's key"
+          ""
         ],
         [
           "starved_thermal|100850000|90000000|252cf871-37de-405a-bf9f-ae126a7b988d|64fb480c-235a-45ab-b55d-505a0477deba|F.Cu",
@@ -551,7 +551,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "/home/shachar/sources/CompuSar/CompuSar-Daughter/Factory",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
