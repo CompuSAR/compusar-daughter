@@ -551,8 +551,8 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "/home/shachar/sources/CompuSar/CompuSar-Daughter/Factory",
-      "pos_files": "",
+      "plot": "/home/shachar/sources/CompuSar/CompuSar-Daughter/Fab",
+      "pos_files": "Fab/",
       "specctra_dsn": "",
       "step": "",
       "svg": "",
@@ -749,6 +749,12 @@
           "group_by": false,
           "label": "Category",
           "name": "Category",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Part #",
+          "name": "LCSC Part #",
           "show": false
         }
       ],

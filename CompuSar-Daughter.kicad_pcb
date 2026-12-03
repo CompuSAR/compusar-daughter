@@ -127,7 +127,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "/home/shachar/sources/CompuSar/CompuSar-Daughter/Factory")
+			(outputdirectory "/home/shachar/sources/CompuSar/CompuSar-Daughter/Fab")
 		)
 	)
 	(net 0 "")
@@ -505,6 +505,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9905e484-06b8-4b25-be09-3f8efb6a82e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65df8e6c-6cf5-4700-b9f9-fc45c414f785")
 			(effects
 				(font
 					(size 1 1)
@@ -908,7 +921,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706114218790912-C22775.pdf?response-content-disposition=attachment%3B%20filename%3DC22775.pdf%3B%20filename%2A%3DUTF-8%27%27C22775.pdf&x-oss-date=20261202T200618Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D2A8iDnZtO4vvdMX7Fh0gtVcxUtZL%2BkDz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qc9dqSQK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqpvTOghUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIQ4ZMy6KWD5sagAETSHAPPK53y7Qz2wOs8tI9epLhCxeGLoXOOCvhFnPtZE1ZNiPs3KlbMU5FBhksbsWyVTW9oaFtU60nbfbYly%2FDuRC2uD7XJJ8Ya8EWhs0hU6ooACK1wE%2BJTZJ7ecsu6szr7M%2Bumn1Nnfj2BG4RBfLK2VaL0Xi9F%2B4q74qRFIk0fyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcCHr7pDoU963XtcHxYCxZWUr%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=2f1b5a9eab1e92dfe81e9319e85478fd229eade0a0d0fd60dd6b827148139b23"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1172,6 +1185,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "71198499-2ec9-48fd-b2d3-5021c80f8220")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C22775"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64484473-a509-42a1-a1bc-a8fb27747065")
 			(effects
 				(font
 					(size 1 1)
@@ -1571,6 +1597,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "02abb17a-033e-4cba-bc4a-a6fe4da00d46")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C7588077"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb598db8-03c1-41dc-85c1-b8d43666b995")
 			(effects
 				(font
 					(size 1 1)
@@ -2045,6 +2084,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25819"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41afe369-1670-45e0-8f71-e644755c33cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/55cc556e-6462-4851-8d40-9bcabb0175c4")
 		(sheetname "/USB hub/")
@@ -2444,6 +2496,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C7588077"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b9615df-e61d-41ea-81a8-79d35ecbf2ad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?23*")
 		(path "/411505be-a8db-485c-b2b7-f92de95ae3bb")
 		(sheetname "/")
@@ -2640,7 +2705,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8770989338689576960-C57112.pdf?response-content-disposition=attachment%3B%20filename%3DC57112.pdf%3B%20filename%2A%3DUTF-8%27%27C57112.pdf&x-oss-date=20261202T195020Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b56778e27a5aa77beefe68216cf04983953c65af40a2f3c8b2255208fa46f55f"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2911,6 +2976,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C57112"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c9cb192-bf0e-42e7-8374-53eaae24486e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/c23791b5-afe6-4a44-8f0a-3f854dd81128")
 		(sheetname "/USB hub/")
@@ -3026,7 +3104,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756925500244021248-C2977550.pdf?response-content-disposition=attachment%3B%20filename%3DC2977550.pdf%3B%20filename%2A%3DUTF-8%27%27C2977550.pdf&x-oss-date=20261202T195029Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b3dc1410e690b7957074edbcb587ccaf9e38b2321e7ed97af01652dd123304cf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3309,6 +3387,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2977550"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "781bf210-d0af-480f-9a08-2404801233c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CP_*")
 		(path "/aa66502d-2492-485f-be21-bcf16dc0e64a")
 		(sheetname "/")
@@ -3571,7 +3662,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706098724622336-C21190.pdf?response-content-disposition=attachment%3B%20filename%3DC21190.pdf%3B%20filename%2A%3DUTF-8%27%27C21190.pdf&x-oss-date=20261202T195045Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=790736339e6797196a847e0e388ad83efc9d677d220848b67d84a26bacf8092e"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3842,6 +3933,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C21190"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec05509f-ad60-4585-aeb1-75540921a584")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/fd29c506-3725-4d40-9dca-1957900000a5")
 		(sheetname "/")
@@ -3959,7 +4063,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8667086713656442880-C14663.pdf?response-content-disposition=attachment%3B%20filename%3DC14663.pdf%3B%20filename%2A%3DUTF-8%27%27C14663.pdf&x-oss-date=20261202T200239Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=969e01d7ebd8ab9adc09bb0f9152cbe68fbe5815f7622638e3c2a9ff4ebd3f18"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4230,6 +4334,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d57c806-519a-45c4-ab66-01ee73f725a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/44b8522e-37ab-47d4-88d1-75103d0cd1eb/910bf047-aa0c-4d9f-8266-d2a8f2ba6950")
 		(sheetname "/Real Time Clock/")
@@ -4347,7 +4464,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706098724622336-C21190.pdf?response-content-disposition=attachment%3B%20filename%3DC21190.pdf%3B%20filename%2A%3DUTF-8%27%27C21190.pdf&x-oss-date=20261202T195045Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=790736339e6797196a847e0e388ad83efc9d677d220848b67d84a26bacf8092e"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4618,6 +4735,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C21190"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "705dc27c-6e7f-4f8a-a5aa-e6e0b18e710a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/44b8522e-37ab-47d4-88d1-75103d0cd1eb/902f95dd-b34a-4a58-8648-9819165d80a8")
 		(sheetname "/Real Time Clock/")
@@ -4735,7 +4865,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756700947915513856-C51933296.pdf?response-content-disposition=attachment%3B%20filename%3DC51933296.pdf%3B%20filename%2A%3DUTF-8%27%27C51933296.pdf&x-oss-date=20261202T195021Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=00d71722aa8eab9fc925f3e4cd491c2d49504c38f618aabba268cf65ef127b69"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5006,6 +5136,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C51933296"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "851643c7-d510-418a-a808-a947959f1b45")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/c46d6f7c-fa3e-4189-bd88-fe806c88f79e")
 		(sheetname "/")
@@ -5172,7 +5315,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756925500244021248-C2977550.pdf?response-content-disposition=attachment%3B%20filename%3DC2977550.pdf%3B%20filename%2A%3DUTF-8%27%27C2977550.pdf&x-oss-date=20261202T195029Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b3dc1410e690b7957074edbcb587ccaf9e38b2321e7ed97af01652dd123304cf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -5448,6 +5591,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ad869b7f-7364-422b-90db-0a403e0e12e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2977550"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e02b9a1-647f-4b1a-a622-7e9e9a1abc29")
 			(effects
 				(font
 					(size 1 1)
@@ -5990,6 +6146,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d23248da-9368-4be3-9d57-fc7eb1845684")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "USB*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/152d887c-315f-4eda-aec9-db97f1d5c698")
 		(sheetname "/USB hub/")
@@ -6384,7 +6553,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588891375374897152-C295072.pdf?response-content-disposition=attachment%3B%20filename%3DC295072.pdf%3B%20filename%2A%3DUTF-8%27%27C295072.pdf&x-oss-date=20261202T195031Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a118d540f2917c9576f3defd7c97a654a2537744eadd96cedc0e419165782742"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6667,6 +6836,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C295072"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a817b82e-c4cf-43f8-9bfa-e3cb1ef21cb6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Crystal*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/3da4fac1-d987-4700-9116-494a443958ff")
 		(sheetname "/USB hub/")
@@ -6853,7 +7035,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706098724622336-C21190.pdf?response-content-disposition=attachment%3B%20filename%3DC21190.pdf%3B%20filename%2A%3DUTF-8%27%27C21190.pdf&x-oss-date=20261202T195045Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=790736339e6797196a847e0e388ad83efc9d677d220848b67d84a26bacf8092e"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7124,6 +7306,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C21190"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f44f454-1701-4648-8f8c-ec693310100b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/44b8522e-37ab-47d4-88d1-75103d0cd1eb/4b0f0eaf-4568-460e-8f98-3e82157274e2")
 		(sheetname "/Real Time Clock/")
@@ -7241,7 +7436,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706098724622336-C21190.pdf?response-content-disposition=attachment%3B%20filename%3DC21190.pdf%3B%20filename%2A%3DUTF-8%27%27C21190.pdf&x-oss-date=20261202T195045Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=790736339e6797196a847e0e388ad83efc9d677d220848b67d84a26bacf8092e"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7505,6 +7700,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d9caa7de-288b-4d7a-96dd-4a0bd1ac7216")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C21190"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "603defae-a7f1-4ab9-b4a7-12ce6f5b3b7b")
 			(effects
 				(font
 					(size 1 1)
@@ -7904,6 +8112,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "994f8db7-1a86-445a-aadb-3c7b04307c9a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C969151"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f23c4f3f-5d66-4c6e-8a66-f1f138a96501")
 			(effects
 				(font
 					(size 1 1)
@@ -8618,6 +8839,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5efa4993-14d5-4d0e-831d-54c25ee6c261")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/61c8e9f7-7ec6-4806-ab36-8aff7d1966f4")
 		(sheetname "/")
@@ -8735,7 +8969,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756700947915513856-C51933296.pdf?response-content-disposition=attachment%3B%20filename%3DC51933296.pdf%3B%20filename%2A%3DUTF-8%27%27C51933296.pdf&x-oss-date=20261202T195021Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=00d71722aa8eab9fc925f3e4cd491c2d49504c38f618aabba268cf65ef127b69"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8999,6 +9233,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8b887a55-464c-405c-94fc-f52acdc61617")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C51933296"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "511f4be2-cb91-411e-9cce-e605b53d3edd")
 			(effects
 				(font
 					(size 1 1)
@@ -9773,7 +10020,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9785,7 +10032,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connector, single row, 01x01, script generated"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9797,11 +10044,24 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64084a5d-80f6-41dd-a6f0-3cdb828eab49")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/d597eb49-f623-4e60-a46a-d4b1a96a34cb")
 		(sheetname "/")
 		(sheetfile "CompuSar-Daughter.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom dnp)
+		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
 			(end 3 0)
@@ -9877,7 +10137,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8667086713656442880-C14663.pdf?response-content-disposition=attachment%3B%20filename%3DC14663.pdf%3B%20filename%2A%3DUTF-8%27%27C14663.pdf&x-oss-date=20261202T200239Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=969e01d7ebd8ab9adc09bb0f9152cbe68fbe5815f7622638e3c2a9ff4ebd3f18"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10141,6 +10401,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "40d9d490-31a6-41cd-9526-163d43ff3e5e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3c902eb-96ca-4e37-a249-1bd68338e947")
 			(effects
 				(font
 					(size 1 1)
@@ -10531,6 +10804,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "69870498-d3fa-4cfc-8365-1fd4f4478c3f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6dff3661-6aef-4667-81a5-dbd02265e8ec")
 			(effects
 				(font
 					(size 1 1)
@@ -10932,7 +11218,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756350736840310784-C393940.pdf?response-content-disposition=attachment%3B%20filename%3DC393940.pdf%3B%20filename%2A%3DUTF-8%27%27C393940.pdf&x-oss-date=20261202T195023Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=384d6ae3fbb6eb340965753dff09b9ae73a7b9687b7f3d1979ebd16846467aec"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11208,6 +11494,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d679ecd2-dee3-4277-869b-09d86d9de3ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C393940"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bdb6a46-5417-4482-88a2-a0c65555c650")
 			(effects
 				(font
 					(size 1 1)
@@ -12006,6 +12305,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dedd33f3-603a-402c-86ef-b2fa6016bf56")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "USB*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/e590fbdb-0c4d-407f-a6a3-b7cf931aa076")
 		(sheetname "/USB hub/")
@@ -12675,6 +12987,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b74c66a4-204e-407f-af89-def51d0f4740")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/44b8522e-37ab-47d4-88d1-75103d0cd1eb/ce95248f-e1b3-4379-8f96-0ed49de1f529")
 		(sheetname "/Real Time Clock/")
@@ -13083,6 +13408,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39407ef6-452c-43e1-906d-49b89a3461bc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/44b8522e-37ab-47d4-88d1-75103d0cd1eb/15c7c046-43ad-4608-a119-8e71899fc61b")
 		(sheetname "/Real Time Clock/")
@@ -13216,7 +13554,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756925500244021248-C2977550.pdf?response-content-disposition=attachment%3B%20filename%3DC2977550.pdf%3B%20filename%2A%3DUTF-8%27%27C2977550.pdf&x-oss-date=20261202T195029Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b3dc1410e690b7957074edbcb587ccaf9e38b2321e7ed97af01652dd123304cf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -13492,6 +13830,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ba52ce63-512a-48ff-be3d-14f69f2888ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2977550"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfba1c5a-0b97-42d3-8e35-b6f49153a11e")
 			(effects
 				(font
 					(size 1 1)
@@ -14025,6 +14376,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bd10f997-b29f-41ce-80c4-251173de8db2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf58a04c-a00c-4ed7-bc83-b203e910c175")
 			(effects
 				(font
 					(size 1 1)
@@ -16613,7 +16977,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8757826611741626368-C965799.pdf?response-content-disposition=attachment%3B%20filename%3DC965799.pdf%3B%20filename%2A%3DUTF-8%27%27C965799.pdf&x-oss-date=20261202T194913Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=bc4ec379cd159b4199f3f5a2bf39c088edf1e016fbfc3749ae846db0565ac37e"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16877,6 +17241,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a97dd553-63b7-4464-bdda-475f45bb2cc0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C965799"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27e6e931-d715-4836-ab5a-d6ce8c65dd31")
 			(effects
 				(font
 					(size 1 1)
@@ -17514,6 +17891,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9fbaaf2-f0f4-43b3-a24f-1c82464aec86")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Crystal*")
 		(path "/44b8522e-37ab-47d4-88d1-75103d0cd1eb/cba8357d-ee98-4ce5-890e-96a631b334f0")
 		(sheetname "/Real Time Clock/")
@@ -17635,7 +18025,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756925500244021248-C2977550.pdf?response-content-disposition=attachment%3B%20filename%3DC2977550.pdf%3B%20filename%2A%3DUTF-8%27%27C2977550.pdf&x-oss-date=20261202T195029Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b3dc1410e690b7957074edbcb587ccaf9e38b2321e7ed97af01652dd123304cf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -17918,6 +18308,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2977550"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4cd3cef9-983e-4b2b-855b-3118fffec90f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CP_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/585daeee-4c58-45f7-9d27-6ef2c4c0fded")
 		(sheetname "/USB hub/")
@@ -18180,7 +18583,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706350722736128-C25803.pdf?response-content-disposition=attachment%3B%20filename%3DC25803.pdf%3B%20filename%2A%3DUTF-8%27%27C25803.pdf&x-oss-date=20261202T195037Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=0dc35abf3d95659a6d33d76a6327db47dbd13e1d0c1123375e4e1bf8807d4fb6"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18451,6 +18854,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25803"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "902dcbaf-f6e7-472a-bd61-30059ec758fe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/1fa41243-93a3-407f-97e0-ae53bd8318ea")
 		(sheetname "/USB hub/")
@@ -18568,7 +18984,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586178145581588480-C23061.pdf?response-content-disposition=attachment%3B%20filename%3DC23061.pdf%3B%20filename%2A%3DUTF-8%27%27C23061.pdf&x-oss-date=20261202T195040Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=6778334bb75dd4c52fa94b288ecb028fa97d5b7fefebfd5e63d5828654c07e2e"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18839,6 +19255,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C23061"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "caaac07d-96a5-4702-8aee-21f9a3540103")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/8188809f-6dd7-4583-9e10-52fce46cb3cb")
 		(sheetname "/")
@@ -18956,7 +19385,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579707103457972224-C19666.pdf?response-content-disposition=attachment%3B%20filename%3DC19666.pdf%3B%20filename%2A%3DUTF-8%27%27C19666.pdf&x-oss-date=20261202T200702Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D2A8iDnZtO4vvdMX7Fh0gtVcxUtZL%2BkDz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qc9dqSQK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqpvTOghUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIQ4ZMy6KWD5sagAETSHAPPK53y7Qz2wOs8tI9epLhCxeGLoXOOCvhFnPtZE1ZNiPs3KlbMU5FBhksbsWyVTW9oaFtU60nbfbYly%2FDuRC2uD7XJJ8Ya8EWhs0hU6ooACK1wE%2BJTZJ7ecsu6szr7M%2Bumn1Nnfj2BG4RBfLK2VaL0Xi9F%2B4q74qRFIk0fyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcCHr7pDoU963XtcHxYCxZWUr%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b5382cf7b2d95ec30802a6d6fb5f5f68e628d9d1c069e78656a48d5add833ca6"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19227,6 +19656,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C19666"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f58756ff-6b05-4ff2-bacd-dd5e6ac7fef0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/c3c4635d-15a0-4054-9cc7-5ecd046261c6")
 		(sheetname "/")
@@ -19342,7 +19784,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8550723919343329280-C191023.pdf?response-content-disposition=attachment%3B%20filename%3DC191023.pdf%3B%20filename%2A%3DUTF-8%27%27C191023.pdf&x-oss-date=20261202T200218Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c5f54401b3ecf8f6def78e623c9bd88e8039cd407676c217b148923934f8bc6c"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19625,6 +20067,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C191023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8afc4eac-2477-4150-baac-a1c8854af439")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/44b8522e-37ab-47d4-88d1-75103d0cd1eb/fb046b0c-4f1c-4937-ad25-e05d22da4e34")
 		(sheetname "/Real Time Clock/")
@@ -19827,7 +20282,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706350722736128-C25803.pdf?response-content-disposition=attachment%3B%20filename%3DC25803.pdf%3B%20filename%2A%3DUTF-8%27%27C25803.pdf&x-oss-date=20261202T195037Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=0dc35abf3d95659a6d33d76a6327db47dbd13e1d0c1123375e4e1bf8807d4fb6"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20098,6 +20553,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25803"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ded29392-4808-4bb3-826b-ec313060e798")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/12cada80-d31b-4d04-841d-d70a251ae0e4")
 		(sheetname "/USB hub/")
@@ -20245,6 +20713,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C5151540"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6506562b-5dec-4d97-b92f-f55a8aaccfbd")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -20469,7 +20950,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756925500244021248-C2977550.pdf?response-content-disposition=attachment%3B%20filename%3DC2977550.pdf%3B%20filename%2A%3DUTF-8%27%27C2977550.pdf&x-oss-date=20261202T195029Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b3dc1410e690b7957074edbcb587ccaf9e38b2321e7ed97af01652dd123304cf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -20752,6 +21233,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2977550"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30243b32-e3ca-4a33-acf4-1adfce959e34")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CP_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/7e53f71a-c40f-40f9-8eb0-6ed2e9be178e")
 		(sheetname "/USB hub/")
@@ -21014,7 +21508,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706131071369216-C22809.pdf?response-content-disposition=attachment%3B%20filename%3DC22809.pdf%3B%20filename%2A%3DUTF-8%27%27C22809.pdf&x-oss-date=20261202T195043Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=5c8340bc8d835dd43dcadd30eea87b7618a7874ab81f50f3723d6c0224a9b32c"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21285,6 +21779,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C22809"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3787519f-8484-4f53-bef0-03a0a1ae374c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/a555475c-6601-49de-87fe-e79f3ebc0aa2")
 		(sheetname "/USB hub/")
@@ -21402,7 +21909,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706381316128768-C25804.pdf?response-content-disposition=attachment%3B%20filename%3DC25804.pdf%3B%20filename%2A%3DUTF-8%27%27C25804.pdf&x-oss-date=20261202T195036Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=0c1923cadb4d045984d7422ae96c8e72fedaa82837092b24836c865c7cb541be"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21673,6 +22180,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25804"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0346fbb-96e4-4c15-bd5f-e84cfd4b5025")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/bc46d616-f081-43ca-bf96-8a72612a43f8")
 		(sheetname "/USB hub/")
@@ -21790,7 +22310,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706131071369216-C22809.pdf?response-content-disposition=attachment%3B%20filename%3DC22809.pdf%3B%20filename%2A%3DUTF-8%27%27C22809.pdf&x-oss-date=20261202T195043Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=5c8340bc8d835dd43dcadd30eea87b7618a7874ab81f50f3723d6c0224a9b32c"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22061,6 +22581,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C22809"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9ae717c1-5a02-46ed-85ef-93a153569362")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/cad4d115-fc68-44a2-9860-722a021758f8")
 		(sheetname "/USB hub/")
@@ -22178,7 +22711,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8667086713656442880-C14663.pdf?response-content-disposition=attachment%3B%20filename%3DC14663.pdf%3B%20filename%2A%3DUTF-8%27%27C14663.pdf&x-oss-date=20261202T200239Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=969e01d7ebd8ab9adc09bb0f9152cbe68fbe5815f7622638e3c2a9ff4ebd3f18"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22449,6 +22982,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de06af9b-df8f-4f94-962b-a2a9f37c7fe8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/1b527e57-3321-4fb7-aa13-5aff868dabc1")
 		(sheetname "/")
@@ -22566,7 +23112,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706265435623424-C23179.pdf?response-content-disposition=attachment%3B%20filename%3DC23179.pdf%3B%20filename%2A%3DUTF-8%27%27C23179.pdf&x-oss-date=20261202T195038Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=310e70a8158fb9bd1d2d29ea819dd5b575226016e04f925b70592c03afbf9820"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -22837,6 +23383,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C23179"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6b3e5c6-1dc1-4a2b-ba33-4f137c616230")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/2cb64509-c552-44bf-95d8-9d78d0f935c0")
 		(sheetname "/USB hub/")
@@ -22954,7 +23513,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8763855851398541312-C2960862.pdf?response-content-disposition=attachment%3B%20filename%3DC2960862.pdf%3B%20filename%2A%3DUTF-8%27%27C2960862.pdf&x-oss-date=20261202T195030Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=fc1279129d3e0d165210c9a9702833bf2bb78b7531f917a6edef5a26d3e90d92"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23225,6 +23784,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2960862"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04de9724-0014-4733-b6f4-08723ffaf20a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/c4297d19-a4ba-4b3e-acf2-9b6768b645ae")
 		(sheetname "/")
@@ -23344,7 +23916,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8667086713656442880-C14663.pdf?response-content-disposition=attachment%3B%20filename%3DC14663.pdf%3B%20filename%2A%3DUTF-8%27%27C14663.pdf&x-oss-date=20261202T200239Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=969e01d7ebd8ab9adc09bb0f9152cbe68fbe5815f7622638e3c2a9ff4ebd3f18"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -23636,6 +24208,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9bfe7ad4-2a0b-493d-ab7e-1c17162062c2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/f7b77d20-5dde-4b96-91de-4ac447e5ea0e")
 		(sheetname "/USB hub/")
@@ -23756,7 +24342,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579707103457972224-C19666.pdf?response-content-disposition=attachment%3B%20filename%3DC19666.pdf%3B%20filename%2A%3DUTF-8%27%27C19666.pdf&x-oss-date=20261202T200702Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D2A8iDnZtO4vvdMX7Fh0gtVcxUtZL%2BkDz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qc9dqSQK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqpvTOghUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIQ4ZMy6KWD5sagAETSHAPPK53y7Qz2wOs8tI9epLhCxeGLoXOOCvhFnPtZE1ZNiPs3KlbMU5FBhksbsWyVTW9oaFtU60nbfbYly%2FDuRC2uD7XJJ8Ya8EWhs0hU6ooACK1wE%2BJTZJ7ecsu6szr7M%2Bumn1Nnfj2BG4RBfLK2VaL0Xi9F%2B4q74qRFIk0fyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcCHr7pDoU963XtcHxYCxZWUr%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b5382cf7b2d95ec30802a6d6fb5f5f68e628d9d1c069e78656a48d5add833ca6"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -24048,6 +24634,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C19666"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0193026a-8f85-469e-bf09-8cb3b980d48f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/9e9dae36-418c-43c7-a02b-cdd6cbd26c26")
 		(sheetname "/USB hub/")
@@ -24168,7 +24768,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756700947915513856-C51933296.pdf?response-content-disposition=attachment%3B%20filename%3DC51933296.pdf%3B%20filename%2A%3DUTF-8%27%27C51933296.pdf&x-oss-date=20261202T195021Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=00d71722aa8eab9fc925f3e4cd491c2d49504c38f618aabba268cf65ef127b69"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -24460,6 +25060,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C51933296"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9e978bd9-aa1e-4c31-9051-24f8e37f358f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/ead4b833-791e-4104-b12e-d67a68bef934")
 		(sheetname "/USB hub/")
@@ -24631,7 +25245,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579707107916242944-C19702.pdf?response-content-disposition=attachment%3B%20filename%3DC19702.pdf%3B%20filename%2A%3DUTF-8%27%27C19702.pdf&x-oss-date=20261202T195047Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f388ac0f7c46aa7fe2e8435da8ed40a8ba91cf27e8c0b9576ae1069c2ce24d9b"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -24923,6 +25537,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C19702"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1e1ab9ec-0d90-43ce-87e7-dd894c19636d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/2e19ac95-71ea-484b-ab6a-84fe62c80148")
 		(sheetname "/USB hub/")
@@ -25043,7 +25671,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8667086713656442880-C14663.pdf?response-content-disposition=attachment%3B%20filename%3DC14663.pdf%3B%20filename%2A%3DUTF-8%27%27C14663.pdf&x-oss-date=20261202T200239Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=969e01d7ebd8ab9adc09bb0f9152cbe68fbe5815f7622638e3c2a9ff4ebd3f18"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -25327,6 +25955,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "afa4a83c-807a-41b5-89fd-303fda6d48eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ca413ffa-8d0c-4c4e-a638-69e7f4e874c8")
 			(effects
 				(font
 					(size 1 1)
@@ -25740,6 +26382,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "f0eb3219-7215-4012-9cd2-c51d3fd14404")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ab3c3d9a-f223-4c28-a97d-545873c07e96")
 			(effects
 				(font
 					(size 1 1)
@@ -26418,7 +27074,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706178202353664-C22962.pdf?response-content-disposition=attachment%3B%20filename%3DC22962.pdf%3B%20filename%2A%3DUTF-8%27%27C22962.pdf&x-oss-date=20261202T195042Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=df4f1789fdfd560944931675ab56c48ecb906602659046085d327168054cd698"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -26710,6 +27366,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C22962"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "43f15434-d95a-443b-8813-ef058497c573")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/3980a4ac-ead2-4446-9dae-011a7d900ffd")
 		(sheetname "/")
@@ -26830,7 +27500,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756700947915513856-C51933296.pdf?response-content-disposition=attachment%3B%20filename%3DC51933296.pdf%3B%20filename%2A%3DUTF-8%27%27C51933296.pdf&x-oss-date=20261202T195021Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=00d71722aa8eab9fc925f3e4cd491c2d49504c38f618aabba268cf65ef127b69"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -27122,6 +27792,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C51933296"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "74bdddf3-fe11-475b-a57c-f6c5624ba757")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/6ff952cb-b72b-4976-a335-32599b7ee49e")
 		(sheetname "/USB hub/")
@@ -27293,7 +27977,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706178202353664-C22962.pdf?response-content-disposition=attachment%3B%20filename%3DC22962.pdf%3B%20filename%2A%3DUTF-8%27%27C22962.pdf&x-oss-date=20261202T195042Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=df4f1789fdfd560944931675ab56c48ecb906602659046085d327168054cd698"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -27585,6 +28269,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C22962"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "18d10441-b8e6-431c-8ff2-81567a11779b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/9e0d017a-394d-4300-887c-4c7d817a3e6b")
 		(sheetname "/")
@@ -27705,7 +28403,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8667086713656442880-C14663.pdf?response-content-disposition=attachment%3B%20filename%3DC14663.pdf%3B%20filename%2A%3DUTF-8%27%27C14663.pdf&x-oss-date=20261202T200239Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=969e01d7ebd8ab9adc09bb0f9152cbe68fbe5815f7622638e3c2a9ff4ebd3f18"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -27997,6 +28695,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "24445ae9-9b4a-49e8-9f9e-b3ece0340db8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/dcd45159-5b78-4bdc-a4e3-39b57948bdb8")
 		(sheetname "/USB hub/")
@@ -28117,7 +28829,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706265435623424-C23179.pdf?response-content-disposition=attachment%3B%20filename%3DC23179.pdf%3B%20filename%2A%3DUTF-8%27%27C23179.pdf&x-oss-date=20261202T195038Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=310e70a8158fb9bd1d2d29ea819dd5b575226016e04f925b70592c03afbf9820"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -28409,6 +29121,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C23179"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4dcbbed0-9326-4f9f-be49-74ba05a856a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/7682da58-af8d-4113-a37c-627e6e6dcde9")
 		(sheetname "/USB hub/")
@@ -28529,7 +29255,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706265435623424-C23179.pdf?response-content-disposition=attachment%3B%20filename%3DC23179.pdf%3B%20filename%2A%3DUTF-8%27%27C23179.pdf&x-oss-date=20261202T195038Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=310e70a8158fb9bd1d2d29ea819dd5b575226016e04f925b70592c03afbf9820"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -28821,6 +29547,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C23179"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2ce611ec-dbcc-43e6-94e5-ca47b340fef7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/310e5b50-9100-4dab-b9cc-c6faa32fa9f6")
 		(sheetname "/USB hub/")
@@ -28941,7 +29681,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8667086713656442880-C14663.pdf?response-content-disposition=attachment%3B%20filename%3DC14663.pdf%3B%20filename%2A%3DUTF-8%27%27C14663.pdf&x-oss-date=20261202T200239Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=969e01d7ebd8ab9adc09bb0f9152cbe68fbe5815f7622638e3c2a9ff4ebd3f18"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -29225,6 +29965,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "73c911bb-76ec-41b3-a421-5e244efc1543")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part #" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2dc23f23-f008-4046-a1f3-1782d581d935")
 			(effects
 				(font
 					(size 1 1)
@@ -29648,6 +30402,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "53ef3d99-e0c8-4cee-b9fc-d20b824ae100")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ab07126b-83c6-43ad-855c-89a0f6420712")
 			(effects
 				(font
 					(size 1 1)
@@ -30132,7 +30900,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706169792909312-C13167.pdf?response-content-disposition=attachment%3B%20filename%3DC13167.pdf%3B%20filename%2A%3DUTF-8%27%27C13167.pdf&x-oss-date=20261202T195035Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=14b8097073d2a979f209ae595b38692f3dd4ba91e532cd744f07ddfbc017188c"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -30424,6 +31192,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C13167"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "26cb1fdb-a4ac-4f09-9aca-a70cf94dbb0d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/35c1772a-3bc3-4169-8ab1-5a9e381ce4a8")
 		(sheetname "/USB hub/")
@@ -30544,7 +31326,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756700947915513856-C51933296.pdf?response-content-disposition=attachment%3B%20filename%3DC51933296.pdf%3B%20filename%2A%3DUTF-8%27%27C51933296.pdf&x-oss-date=20261202T195021Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=00d71722aa8eab9fc925f3e4cd491c2d49504c38f618aabba268cf65ef127b69"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -30836,6 +31618,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C51933296"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bf415133-6a11-47c2-96ee-7202dbbefb55")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/0dd122f9-bb17-41b0-9e0f-b700cf57e743")
 		(sheetname "/USB hub/")
@@ -31007,7 +31803,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8756700947915513856-C51933296.pdf?response-content-disposition=attachment%3B%20filename%3DC51933296.pdf%3B%20filename%2A%3DUTF-8%27%27C51933296.pdf&x-oss-date=20261202T195021Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=00d71722aa8eab9fc925f3e4cd491c2d49504c38f618aabba268cf65ef127b69"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -31299,6 +32095,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C51933296"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a4edff51-ea4b-44ce-a15a-dc2da3a71e4b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/71729a26-f260-4eec-8d4f-233c23b6ea97")
 		(sheetname "/USB hub/")
@@ -31470,7 +32280,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579707107916242944-C19702.pdf?response-content-disposition=attachment%3B%20filename%3DC19702.pdf%3B%20filename%2A%3DUTF-8%27%27C19702.pdf&x-oss-date=20261202T195047Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f388ac0f7c46aa7fe2e8435da8ed40a8ba91cf27e8c0b9576ae1069c2ce24d9b"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -31762,6 +32572,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC Part #" "C19702"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ec1ad096-2d67-49f4-bf3b-ee2c0d8f0dd6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/70f763ed-c49a-448e-ae07-cda53ade6bca/c1416ddb-ab77-417a-a13b-69c868db3d45")
 		(sheetname "/USB hub/")
@@ -31882,7 +32706,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579707103457972224-C19666.pdf?response-content-disposition=attachment%3B%20filename%3DC19666.pdf%3B%20filename%2A%3DUTF-8%27%27C19666.pdf&x-oss-date=20261202T200702Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6D2A8iDnZtO4vvdMX7Fh0gtVcxUtZL%2BkDz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qc9dqSQK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqpvTOghUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIQ4ZMy6KWD5sagAETSHAPPK53y7Qz2wOs8tI9epLhCxeGLoXOOCvhFnPtZE1ZNiPs3KlbMU5FBhksbsWyVTW9oaFtU60nbfbYly%2FDuRC2uD7XJJ8Ya8EWhs0hU6ooACK1wE%2BJTZJ7ecsu6szr7M%2Bumn1Nnfj2BG4RBfLK2VaL0Xi9F%2B4q74qRFIk0fyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NcCHr7pDoU963XtcHxYCxZWUr%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b5382cf7b2d95ec30802a6d6fb5f5f68e628d9d1c069e78656a48d5add833ca6"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -32166,6 +32990,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "03ed81cf-7baf-4761-8cc1-d5a5d9d0a9d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part #" "C19666"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "42b12aa8-ae0d-4b6f-b5a5-a73935353f14")
 			(effects
 				(font
 					(size 1 1)
