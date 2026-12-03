@@ -1701,131 +1701,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3V3"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "+3V3"
-				(at 0 3.556 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3V3\""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "+3V3_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3V3_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+5V"
 			(power)
 			(pin_numbers
@@ -2152,12 +2027,6 @@
 		(uuid "3532c2f8-19dd-47e1-a497-b0359fc9c931")
 	)
 	(junction
-		(at 114.3 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3c1bf134-263a-4451-8b54-b5cf60622a49")
-	)
-	(junction
 		(at 237.49 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2168,12 +2037,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4565980d-1007-45fc-aefd-85d2731c4d48")
-	)
-	(junction
-		(at 132.08 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "47f6dc5d-00ea-49dc-a542-ea78e1a936d1")
 	)
 	(junction
 		(at 275.59 45.72)
@@ -2260,26 +2123,26 @@
 		(uuid "d26c092f-fd93-44f8-aa29-98938bc416be")
 	)
 	(junction
-		(at 109.22 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d36e5193-110c-43a4-9c9d-80930dd2cd5a")
-	)
-	(junction
 		(at 48.26 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3af4892-e87e-4075-a3fa-27896266c755")
 	)
-	(junction
-		(at 111.76 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f305d0ce-7af3-412c-8ec0-5ed720c7c968")
-	)
 	(no_connect
 		(at 124.46 114.3)
 		(uuid "04598f01-eca1-4558-b62f-0038f423eb47")
+	)
+	(no_connect
+		(at 111.76 63.5)
+		(uuid "27adb717-25e8-4254-9bf9-8db6aa6a5d8d")
+	)
+	(no_connect
+		(at 109.22 63.5)
+		(uuid "6d958447-a283-41c9-95b7-fce59d371350")
+	)
+	(no_connect
+		(at 114.3 63.5)
+		(uuid "866f12e1-643d-4bb0-af9f-c50be04928b5")
 	)
 	(wire
 		(pts
@@ -2290,16 +2153,6 @@
 			(type default)
 		)
 		(uuid "023b5e74-cf5f-4391-a974-de0d571bd409")
-	)
-	(wire
-		(pts
-			(xy 129.54 62.23) (xy 132.08 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "028570b4-ef65-45cd-8afe-195acd47f4d5")
 	)
 	(wire
 		(pts
@@ -2353,26 +2206,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 52.07) (xy 132.08 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13d5953a-bb47-4374-a560-b33aac40617a")
-	)
-	(wire
-		(pts
-			(xy 114.3 62.23) (xy 114.3 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "150809c0-051f-495c-afde-6da95963d21e")
-	)
-	(wire
-		(pts
 			(xy 50.8 133.35) (xy 71.12 133.35)
 		)
 		(stroke
@@ -2390,16 +2223,6 @@
 			(type default)
 		)
 		(uuid "18b8cb97-822e-4809-a671-29833f32daf7")
-	)
-	(wire
-		(pts
-			(xy 109.22 39.37) (xy 109.22 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1936b198-719d-41d4-8b78-b99a9bae184d")
 	)
 	(wire
 		(pts
@@ -2430,16 +2253,6 @@
 			(type default)
 		)
 		(uuid "1b4d7794-77ab-4b88-8f63-fd17c3dbed4a")
-	)
-	(wire
-		(pts
-			(xy 111.76 52.07) (xy 111.76 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ba14882-a087-4390-a3f5-84c46abf5fbf")
 	)
 	(wire
 		(pts
@@ -2630,16 +2443,6 @@
 			(type default)
 		)
 		(uuid "332f9637-624c-415a-a564-6d114932879e")
-	)
-	(wire
-		(pts
-			(xy 132.08 59.69) (xy 143.51 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33ea4cdc-e33f-4120-87c1-a220bb8117c0")
 	)
 	(wire
 		(pts
@@ -2853,16 +2656,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 60.96) (xy 143.51 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d3ef91d-a9d7-4d40-aad9-560b89ad06b3")
-	)
-	(wire
-		(pts
 			(xy 233.68 86.36) (xy 233.68 118.11)
 		)
 		(stroke
@@ -2953,16 +2746,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 57.15) (xy 114.3 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67b4d033-c53c-4a12-bb06-f5b6de3b63af")
-	)
-	(wire
-		(pts
 			(xy 91.44 124.46) (xy 106.68 124.46)
 		)
 		(stroke
@@ -2980,16 +2763,6 @@
 			(type default)
 		)
 		(uuid "6896bd93-97dd-4574-b32d-19b1b1ebdd98")
-	)
-	(wire
-		(pts
-			(xy 127 40.64) (xy 127 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69a0d014-dbd7-4acc-86b9-8f5818ede560")
 	)
 	(wire
 		(pts
@@ -3083,16 +2856,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 57.15) (xy 114.3 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76946c5b-178b-4cf7-866a-77159f58b176")
-	)
-	(wire
-		(pts
 			(xy 132.08 152.4) (xy 132.08 149.86)
 		)
 		(stroke
@@ -3110,16 +2873,6 @@
 			(type default)
 		)
 		(uuid "78d1fef9-38c6-49e7-a2c2-46cb75ac160e")
-	)
-	(wire
-		(pts
-			(xy 127 39.37) (xy 121.92 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7996bdf6-e164-4589-8888-d49b2af0c560")
 	)
 	(wire
 		(pts
@@ -3240,16 +2993,6 @@
 			(type default)
 		)
 		(uuid "8ee0ce69-0391-44b0-b231-ec37e32ea5f1")
-	)
-	(wire
-		(pts
-			(xy 132.08 62.23) (xy 132.08 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fd1d798-13a5-4e47-9005-fe5cacf0bd45")
 	)
 	(wire
 		(pts
@@ -3443,16 +3186,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 39.37) (xy 109.22 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5675f9a-4557-42bf-a9d9-46b2a5a7867f")
-	)
-	(wire
-		(pts
 			(xy 128.27 74.93) (xy 128.27 76.2)
 		)
 		(stroke
@@ -3513,16 +3246,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 62.23) (xy 114.3 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf56eee3-1104-4a66-92ad-64d7a27e1286")
-	)
-	(wire
-		(pts
 			(xy 158.75 68.58) (xy 124.46 68.58)
 		)
 		(stroke
@@ -3573,16 +3296,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 35.56) (xy 109.22 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c89fe0bc-ffc1-402a-94ab-76eb6f218474")
-	)
-	(wire
-		(pts
 			(xy 77.47 102.87) (xy 88.9 102.87)
 		)
 		(stroke
@@ -3630,16 +3343,6 @@
 			(type default)
 		)
 		(uuid "cfc4f7de-5958-4e3f-a57e-f61b27f8ef3e")
-	)
-	(wire
-		(pts
-			(xy 132.08 52.07) (xy 132.08 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfe7e356-e91e-40eb-891d-2af3a97eb8d6")
 	)
 	(wire
 		(pts
@@ -3750,16 +3453,6 @@
 			(type default)
 		)
 		(uuid "dedf53a3-784b-4a50-8a18-3017369cac66")
-	)
-	(wire
-		(pts
-			(xy 111.76 63.5) (xy 111.76 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dfa6323a-ca9e-4f0b-9889-014126215dca")
 	)
 	(wire
 		(pts
@@ -5744,254 +5437,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 115.57 52.07 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2e19ac95-71ea-484b-ab6a-84fe62c80148")
-		(property "Reference" "C12"
-			(at 115.57 44.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10µF"
-			(at 115.57 46.99 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 111.76 53.0352 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579707107916242944-C19702.pdf?response-content-disposition=attachment%3B%20filename%3DC19702.pdf%3B%20filename%2A%3DUTF-8%27%27C19702.pdf&x-oss-date=20261202T195047Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f388ac0f7c46aa7fe2e8435da8ed40a8ba91cf27e8c0b9576ae1069c2ce24d9b"
-			(at 115.57 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 115.57 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Attrition Qty" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Category" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Class" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Emitted Color" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Minimum Qty" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Operating Temperature Range" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Overload Voltage (Max)" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Part" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power(Watts)" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Price" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Process" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Resistance" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature Coefficient" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Type" ""
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part #" "C19702"
-			(at 115.57 52.07 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "4dd9d20f-8414-4e05-9d7c-c8451f69ec52")
-		)
-		(pin "1"
-			(uuid "0e1c0e5f-cfe5-4e64-8913-959d62345383")
-		)
-		(instances
-			(project "CompuSar-Daughter"
-				(path "/77e944fc-0d48-45ba-8b41-c4bedb161004/70f763ed-c49a-448e-ae07-cda53ade6bca"
-					(reference "C12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 194.31 105.41 270)
 		(unit 1)
@@ -6740,72 +6185,6 @@
 			(project "CompuSar-Daughter"
 				(path "/77e944fc-0d48-45ba-8b41-c4bedb161004/70f763ed-c49a-448e-ae07-cda53ade6bca"
 					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 127 40.64 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3a02fb1c-fef1-48ae-81dd-9af01b67d6e6")
-		(property "Reference" "#PWR028"
-			(at 127 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 127 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 127 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 127 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bcc71c8a-eeb8-49b4-b7a0-3b5faf31e2d8")
-		)
-		(instances
-			(project "CompuSar-Daughter"
-				(path "/77e944fc-0d48-45ba-8b41-c4bedb161004/70f763ed-c49a-448e-ae07-cda53ade6bca"
-					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -10123,7 +9502,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C9359"
 			(at 106.68 91.44 0)
 			(effects
 				(font
@@ -10535,137 +9914,6 @@
 			(project "CompuSar-Daughter"
 				(path "/77e944fc-0d48-45ba-8b41-c4bedb161004/70f763ed-c49a-448e-ae07-cda53ade6bca"
 					(reference "#PWR030")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 109.22 35.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "abad7cb6-5bc6-4f2a-807a-fe74f9ee7065")
-		(property "Reference" "#PWR026"
-			(at 109.22 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 109.22 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 109.22 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 109.22 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d6e789f6-bd71-4786-b291-892ce8ac0736")
-		)
-		(instances
-			(project "CompuSar-Daughter"
-				(path "/77e944fc-0d48-45ba-8b41-c4bedb161004/70f763ed-c49a-448e-ae07-cda53ade6bca"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 143.51 60.96 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b25c3f92-6c9e-4632-b057-14b1fd03ed05")
-		(property "Reference" "#PWR037"
-			(at 143.51 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 143.51 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 143.51 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 143.51 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fd8c278a-de3d-465b-ad95-fb0320050254")
-		)
-		(instances
-			(project "CompuSar-Daughter"
-				(path "/77e944fc-0d48-45ba-8b41-c4bedb161004/70f763ed-c49a-448e-ae07-cda53ade6bca"
-					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -12315,254 +11563,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 118.11 39.37 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dcd45159-5b78-4bdc-a4e3-39b57948bdb8")
-		(property "Reference" "C7"
-			(at 118.11 31.75 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0.1µF"
-			(at 118.11 34.29 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 114.3 40.3352 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8667086713656442880-C14663.pdf?response-content-disposition=attachment%3B%20filename%3DC14663.pdf%3B%20filename%2A%3DUTF-8%27%27C14663.pdf&x-oss-date=20261202T200239Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=969e01d7ebd8ab9adc09bb0f9152cbe68fbe5815f7622638e3c2a9ff4ebd3f18"
-			(at 118.11 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 118.11 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Attrition Qty" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Category" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Class" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Emitted Color" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Minimum Qty" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Operating Temperature Range" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Overload Voltage (Max)" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Part" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power(Watts)" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Price" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Process" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Resistance" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature Coefficient" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Type" ""
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part #" "C14663"
-			(at 118.11 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "c0e32bce-3172-40fc-bae9-ba6325530406")
-		)
-		(pin "1"
-			(uuid "7aa51d89-aa9d-492d-995f-5841e1c9f5b0")
-		)
-		(instances
-			(project "CompuSar-Daughter"
-				(path "/77e944fc-0d48-45ba-8b41-c4bedb161004/70f763ed-c49a-448e-ae07-cda53ade6bca"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 237.49 40.64 0)
 		(unit 1)
@@ -13635,254 +12635,6 @@
 			(project "CompuSar-Daughter"
 				(path "/77e944fc-0d48-45ba-8b41-c4bedb161004/70f763ed-c49a-448e-ae07-cda53ade6bca"
 					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 125.73 62.23 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f7b77d20-5dde-4b96-91de-4ac447e5ea0e")
-		(property "Reference" "C13"
-			(at 125.73 54.61 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0.1µF"
-			(at 125.73 57.15 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 121.92 63.1952 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8667086713656442880-C14663.pdf?response-content-disposition=attachment%3B%20filename%3DC14663.pdf%3B%20filename%2A%3DUTF-8%27%27C14663.pdf&x-oss-date=20261202T200239Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=969e01d7ebd8ab9adc09bb0f9152cbe68fbe5815f7622638e3c2a9ff4ebd3f18"
-			(at 125.73 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 125.73 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Attrition Qty" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Category" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Class" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Emitted Color" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Minimum Qty" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Operating Temperature Range" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Overload Voltage (Max)" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Part" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power(Watts)" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Price" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Process" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Resistance" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature Coefficient" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Type" ""
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part #" "C14663"
-			(at 125.73 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "ae8dcd72-a407-4b51-a54f-700dbb5285b7")
-		)
-		(pin "1"
-			(uuid "bdf05ff8-15c1-4e9c-a750-c55fce1d5bf1")
-		)
-		(instances
-			(project "CompuSar-Daughter"
-				(path "/77e944fc-0d48-45ba-8b41-c4bedb161004/70f763ed-c49a-448e-ae07-cda53ade6bca"
-					(reference "C13")
 					(unit 1)
 				)
 			)

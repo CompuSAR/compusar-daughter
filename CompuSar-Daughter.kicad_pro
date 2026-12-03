@@ -60,10 +60,6 @@
       ],
       "drc_exclusions": [
         [
-          "lib_footprint_mismatch|121417500|90170000|8d38e8d0-c5c5-487d-9700-b2e8f32d199c|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
           "silk_overlap|84975000|105475000|415ce638-b259-4806-addb-bd524d8d557e|a5b6ecba-f404-4405-9a09-b3ae70eb47c5",
           ""
         ],
@@ -755,7 +751,7 @@
           "group_by": false,
           "label": "LCSC Part #",
           "name": "LCSC Part #",
-          "show": false
+          "show": true
         }
       ],
       "filter_string": "",
