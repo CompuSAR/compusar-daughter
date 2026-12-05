@@ -6218,7 +6218,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "JLCPCB_parts:CRYSTAL-SMD_L7.0-W4.0-LS7.8"
+		(property "Footprint" "JLCPCB_parts:CRYSTAL-SMD_L11.4-W4.7-LS12.7"
 			(at 77.47 106.68 0)
 			(effects
 				(font
@@ -6227,7 +6227,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588891375374897152-C295072.pdf?response-content-disposition=attachment%3B%20filename%3DC295072.pdf%3B%20filename%2A%3DUTF-8%27%27C295072.pdf&x-oss-date=20261202T195031Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HGBtiAuqpT3JaBd0nr0VIbStZvoaDv0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfsM3CYK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrNGt1g96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIrSbIdqKWD5sagAFgKedB5YbADPkuEV2Hs%2Fq8DWRTuQqlrwxmauD%2Fr4YiIQGCQn15NaFYxtnG5nRRhN2UkIAq6UWevCMwOjHU%2FjGTzMiO3d06LQ6se%2BdpyRcyHdCOQQYihpz3EH%2FKdPkjisjtocljqfYqDG%2Bw458qJ6DFxz34xiFskDH%2BdyV7eIQQoCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbsMb4WurkTjuoZ5RNFYCNeD1%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a118d540f2917c9576f3defd7c97a654a2537744eadd96cedc0e419165782742"
+		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8603145538368131072-C5383154.pdf?response-content-disposition=attachment%3B%20filename%3DC5383154.pdf%3B%20filename%2A%3DUTF-8%27%27C5383154.pdf&x-oss-date=20261205T100256Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6Hyf9nx3qxnx6WoSWjFomkEP%2FlcrK3jkTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qfpV600N557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWmrlz%2FgasJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkID%2Bh%2F46KWD5sagAEQJVlT8ncnv9EpZTphiIHxdYcplwI6%2Bapxhyn1edNoFzjF5DdKwBgeay6tbyaTRJ6WtFPk%2BEQGbufcFaDhJmbdr454AM6zr12HjCdL7u7nOFoCZ9z5kRjy0e4jIIpZPwNSlBZy%2B5E3KjXqXAaN46XWHzvF9Ttv0HMs66%2FLQz%2BqhyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbG4cE3sFpgCKNtFiQ3vpChHs%2F20261205%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c8ecd83f707dd1d506e79aca1bbe5dec3ed2a5907ca2504212542d79daf243e0"
 			(at 77.47 106.68 0)
 			(effects
 				(font
@@ -6416,7 +6416,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C295072"
+		(property "LCSC Part #" "C5383154"
 			(at 77.47 106.68 90)
 			(effects
 				(font
